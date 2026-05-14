@@ -1,0 +1,622 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(226, 226, 226);
+}
+
+.big-div {
+    height: 100vh;
+    background-image: url(https://images.stockcake.com/public/7/9/2/792aa89b-57bc-4e14-a41a-22e526117912_large/golden-mosque-sunset-stockcake.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* .normal{
+    color: black;
+    transition-property: color;
+    transition-timing-function: ease-in-out;
+    transition-duration: 0.3s;
+} */
+
+
+.nav-bar {
+    padding-block: 10px;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(255, 255, 255, 0.518);
+}
+
+.navigation {
+    display: flex;
+    gap: 15px;
+}
+
+.active {
+    color: goldenrod;
+}
+
+.heading span {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navlinks a {
+    /* font */
+    text-decoration: none;
+}
+
+
+.btn {
+    background-color: #fbb129;
+    color: black;
+    padding-inline: 15px;
+    padding-block: 5px;
+    text-decoration: none;
+}
+
+.para1 {
+    background-color: rgba(255, 255, 255, 0.387);
+    padding: 30px;
+    padding-right: 100px;
+    width: fit-content;
+    margin-top: 100px;
+    margin-left: 60px;
+}
+
+.heading-1 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.first-main-heading {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.golden-btn {
+    background-color: goldenrod;
+    color: black;
+    width: fit-content;
+    padding-inline: 10px;
+    padding-block: 5px;
+    cursor: pointer;
+}
+
+.navigation a{
+    color: black;
+}
+
+.navigation a:hover{
+    background-color: black;
+ color: #fbb129;
+ transition: 0.5s color;   
+}
+
+.golden-btn:hover{
+    background-color: black;
+
+ color: #fbb129;
+ transition: 0.5s color;
+}
+
+/* Second Page */
+
+.sec-page {
+    display: flex;
+    height: 100vh;
+}
+
+.left {
+    display: flex;
+}
+
+.one-img img {
+    width: 20vw;
+    height: 80vh;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.sec-page-mid {
+    margin-top: 15px;
+    margin-left: 15px;
+}
+
+.two-img img {
+    width: 20vw;
+    height: 40vh;
+}
+
+.right {
+    margin-top: 15px;
+    margin-left: 40px;
+}
+
+.about-mosque {
+    width: 80%;
+    display: grid;
+}
+
+.items {
+    display: flex;
+    margin-bottom: 10px;
+    height: 20vh;
+}
+
+.vision-h1{
+    margin-top: 30px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.h1-p{
+    margin-left: 9px;
+}
+
+.heading-mosque {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.sub-heading-mosque {
+    font-size: 10px;
+}
+
+
+.about-mosqu2 {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.svg svg {
+    width: 40px;
+    margin-top: 30px;
+}
+
+.items img {
+    width: 50px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.price {
+    font-size: 40px;
+    margin-left: 20px;
+}
+
+.raised {
+    display: block;
+    font-size: 20px;
+    margin-left: 50px;
+}
+
+.price-tag{
+    display: flex;
+    flex-direction: column;
+}
+
+.bottom {
+    display: flex;
+}
+
+.left2{
+    margin-left: 30px;
+}
+
+.right2 {
+    margin-left: 35%;
+}
+
+
+/* 3rd Page */
+
+.third-page {
+    height: 100vh;
+}
+
+
+.third-1 {
+    background-color: gold;
+    display: flex;
+    align-items: center;
+    width: 60%;
+    margin-inline: auto;
+    padding-block: 15px;
+    padding-inline: 25px;
+}
+
+.img-third {
+    display: flex;
+}
+
+.img-third img {
+    width: 50px;
+}
+
+.third-para {
+    margin-left: 20px;
+    font-size: 23px;
+}
+
+.btn-third {
+    margin-left: 420px;
+    background-color: white;
+    padding: 10px;
+}
+
+/* third-2 */
+.third-2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.activies,
+.our-activity {
+    margin-inline: auto;
+}
+
+.activies {
+    margin-top: 50px;
+}
+
+.our-activity {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.third-3 {
+    /* border: 1px solid red; */
+    width: 90%;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
+
+.img-tird {
+    border: 1px solid red;
+    /* display: flex; */
+    width: fit-content;
+}
+
+
+
+.img-tird svg {
+    display: flex;
+    width: 40px;
+}
+
+.h1-third {
+    font-size: x-large;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.p-third {
+    font-size: 10px;
+}
+
+.btn-gold {
+    width: fit-content;
+    background-color: gold;
+    padding-inline: 45px;
+    padding-block: 5px;
+    margin-top: 10px;
+
+}
+
+.item-1 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px;
+}
+
+.third-left {
+    width: fit-content;
+    display: flex;
+    height: 70%;
+    margin-top: 25px;
+}
+
+
+.third-left svg {
+    width: 80px;
+}
+
+.third-item {
+    padding-inline: 5px;
+    padding-block: 10px;
+    padding-bottom: 40px;
+    margin-top: 30px;
+    background-color: white;
+}
+
+/* fourth page */
+
+.fourth-page {
+    height: 100vh;
+}
+
+.fourth-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.join-comm {
+    margin-top: 10px;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.fourth-bottom {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 90%;
+    margin-top: 25px;
+    margin-left: 20px;
+    gap: 10px;
+}
+
+.f-items {
+    background-color: white;
+    padding-inline: 15px;
+    padding-block: 10px;
+}
+
+.date-admin {
+    margin-top: 10px;
+}
+
+.f-h {
+    font-size: xx-large;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.f-p {
+    padding-bottom: 50px;
+}
+
+/* FIFTH PAGE */
+
+.fifth-page {
+    height: 100vh;
+}
+
+.fifth-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.our-team {
+    font-size: 100px;
+}
+
+.fif-left {
+    position: relative;
+    width: 15%;
+    top: 40px;
+    left: 150px;
+    display: flex;
+}
+
+.fif-img {
+    background-color: white;
+    padding: 15px;
+}
+
+.fif-img img {
+    height: 50vh;
+    width: 25vw;
+}
+
+.fifth-bottom {
+    display: flex;
+}
+
+.fif-right {
+    width: 59%;
+    position: relative;
+    left: 400px;
+    top: 30px;
+}
+
+.fif-r-h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.president {
+    font-weight: normal;
+    font-size: 15px;
+}
+
+.fif-p {
+    margin-top: 10px;
+    width: 90%;
+}
+
+.fif-svg {
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.fif-svg svg {
+    padding: 10px;
+    gap: 10px;
+    background-color: gold;
+    cursor: pointer;
+    width: 30px;
+}
+
+.line {
+    margin-top: 20px;
+    width: 90%;
+    border: 1px solid gold;
+}
+
+.fif-right-bottom {
+    width: 60%;
+    display: flex;
+    gap: 20px;
+}
+
+.fif-right-b-img {
+    width: 50%;
+    margin-top: 10px;
+}
+
+.fif-right-bottom img {
+    width: 100%;
+    height: 80%;
+}
+
+/* Sixth page */
+
+.sixth-page {
+    height: 100vh;
+    background-color: black;
+    color: white;
+}
+
+.sixth-top {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+    padding-inline: 90px;
+}
+
+.our-newsletter {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.six-top-right {
+    background-color: white;
+    height: fit-content;
+    width: fit-content;
+    padding-left: 400px;
+    padding-right: 20px;
+    padding-block: 15px;
+}
+
+.six-top-right button {
+    background-color: gold;
+    font-size: 20px;
+    border: none;
+    padding: 10px;
+}
+
+.donation-btn{
+    margin-top: 20px;
+    padding-inline: 25px;
+}
+
+.line2 {
+    border: 1px solid gray;
+    margin-top: 20px;
+    width: 90%;
+    margin-inline: auto;
+}
+
+.sixth-mid {
+    margin-top: 90px;
+    display: grid;
+    grid-template-columns: 25% 25% 15% 25%;
+    gap: 40px;
+}
+.sixthmid-1{
+    padding-left: 80px;
+}
+
+.sixthmid-h1{
+    font-size: 30px;
+}
+
+.sixthmid-p{
+    margin-top: 10px;
+    width: 100%;
+}
+
+.sixthmid-1 button{
+    border: none;
+}
+
+.linmid1{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 1px solid gray;
+}
+
+.sixthmid-2 svg {
+    width: 25px;
+    margin-right: 10px;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: gold;
+}
+
+.sixthmid-3-h1{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.sixthmid-3-links span{
+    display: block;
+    margin-top: 8px;
+}
+
+.line3{
+    border: 1px solid gray;
+    margin-block: 15px;
+}
+
+.sixthmid-4{
+    margin-right: 90px;
+}
+
+.sixthmid-4-h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.sixth-img-p{
+    gap: 30px;
+    display: flex;
+}
+
+.sixthmid-left img{
+    width: 100px;
+}
+
+.line4{
+    margin-top: 90px;
+    margin-bottom: 20px;
+}
+
+.sixth-bottom{
+    margin-inline: 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+/* Login Form */
+
+.login-page{
+    /* color:#fbb129; */
+    color: black;
+    margin-top: 100px;
+    width: 60%;
+    margin-inline: auto;
+}
